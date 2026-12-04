@@ -25,6 +25,10 @@
 [data-theme="black"] {
   --color-accent: oklch(73.7% 0.125 229);
   --color-accent-content: oklch(100% 0 0);
+  /* Match silk's rounding (black defaults all radii to 0) */
+  --radius-selector: 2rem;
+  --radius-field: 0.5rem;
+  --radius-box: 1rem;
 }
 
 [data-theme="black"] .logo-png {

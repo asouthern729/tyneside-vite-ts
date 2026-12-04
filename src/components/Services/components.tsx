@@ -15,6 +15,7 @@ type ServiceCardProps = {
   title: string
   description: string
   icon: string
+  featured?: boolean
 }
 
 export const Services = () => (
@@ -25,17 +26,18 @@ export const Services = () => (
         icon={service.icon}
         title={service.title}
         description={service.description}
+        featured={service.featured}
       />
     ))}
   </div>
 )
 
-const ServiceCard = ({ title, description, icon }: ServiceCardProps) => (
-  <div className="card border border-base-300 bg-base-100 transition-transform duration-300 hover:-translate-y-2">
+const ServiceCard = ({ title, description, icon, featured }: ServiceCardProps) => (
+  <div className={`card border border-base-300 bg-base-100 transition-transform duration-300 hover:-translate-y-2 ${featured ? "md:col-span-3" : ""}`}>
     <div className="card-body">
       <div className="mb-3 flex justify-center"><img src={icon} alt="" className="h-12 w-12" /></div>
       <h3 className="card-title mx-auto text-base-content whitespace-nowrap">{title}</h3>
-      <p className="p-2 text-base-content/70 leading-loose">{description}</p>
+      <p className="p-2 text-center text-base-content/70 leading-loose">{description}</p>
     </div>
   </div>
 )

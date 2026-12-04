@@ -37,7 +37,7 @@ const Heading = () => (
 
 const SubHeading = () => (
   <p className="mb-10 text-base leading-relaxed text-base-content/70 md:text-lg lg:text-xl">
-    Tyneside Innovations delivers precision web development and AI integration
-    for government agencies and forward-thinking businesses.
+    Tyneside Innovations engineers custom AI-powered platforms, and the cloud
+    infrastructure behind them, built around how your business actually works.
   </p>
 )
